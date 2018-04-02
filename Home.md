@@ -1,11 +1,11 @@
 **Entrega 1 (Entrevista + SRS)**
 
-[entrevista 1](https://docs.google.com/document/d/1w-o5q9bpo8YpR5lL9OTM8mgb7xftVYBA0WQNk-1AvoQ/edit?usp=drivesdk&ouid=101427447529220250726)
+* [Entrevista 1](https://docs.google.com/document/d/1w-o5q9bpo8YpR5lL9OTM8mgb7xftVYBA0WQNk-1AvoQ/edit?usp=drivesdk&ouid=101427447529220250726)
 
 
-[entrevista 2](https://docs.google.com/document/d/1grwxr-ntZi7RnF8bcPhFTVR55Xo_rluO9ThcnFRnHO8/edit?usp=drivesdk&ouid=101427447529220250726)
+* [Entrevista 2](https://docs.google.com/document/d/1grwxr-ntZi7RnF8bcPhFTVR55Xo_rluO9ThcnFRnHO8/edit?usp=drivesdk&ouid=101427447529220250726)
 
-[SRS](https://docs.google.com/document/d/1lLz6ezdgiA6KIUc1Nir8ZTIRErLQ4XVall8K_2-W3W4/edit?usp=drivesdk&ouid=101427447529220250726)
+* [SRS](https://docs.google.com/document/d/1lLz6ezdgiA6KIUc1Nir8ZTIRErLQ4XVall8K_2-W3W4/edit?usp=drivesdk&ouid=101427447529220250726)
 
 **Entrega 2 (Pila de producto + DER)**
 
