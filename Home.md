@@ -8,7 +8,7 @@
 * [SRS](https://docs.google.com/document/d/1lLz6ezdgiA6KIUc1Nir8ZTIRErLQ4XVall8K_2-W3W4/edit?usp=drivesdk&ouid=101427447529220250726)
 
 **Entrega 2 (Pila de producto + DER)**
-* [DER](https://drive.google.com/open?id=19SwMUGU0cvLOTAehBp5pzss7-kgzeoST)
+* [DER](https://drive.google.com/open?id=1mbUdN9dXXWqSiXzicmhXeblBxZDbcD_y)
 
 **Entrega 3 (Planificación + riesgos)**
 
