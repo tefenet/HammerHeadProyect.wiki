@@ -12,7 +12,7 @@
 * [DER](https://drive.google.com/open?id=1mbUdN9dXXWqSiXzicmhXeblBxZDbcD_y)
 
 **Entrega 3 (Planificación + riesgos)**
-*[PGP]https://docs.google.com/document/d/1CCH-0vp3VbJlojpL6xSt2-OWr9AOI84xDpaNlUe-1Mw/edit?usp=sharing
+* [PGP](https://docs.google.com/document/d/1CCH-0vp3VbJlojpL6xSt2-OWr9AOI84xDpaNlUe-1Mw/edit?usp=sharing)
 
 
 
