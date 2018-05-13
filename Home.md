@@ -15,4 +15,5 @@
 * [PGP](https://docs.google.com/document/d/1CCH-0vp3VbJlojpL6xSt2-OWr9AOI84xDpaNlUe-1Mw/edit?usp=sharing)
 * [Riesgos](https://docs.google.com/document/d/1_aEH0Om2fyRFwD14wEV--0gTxT3g0FX7u34fCG4tM-Q/edit?usp=sharing)
 
-
+**Scrums**
+* [Scrum diario (7/5/2018)](https://drive.google.com/open?id=1qSICBuHspBrHDRSv70GrBlJFFvMqBhRX)
