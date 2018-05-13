@@ -9,7 +9,7 @@
 * [SRS ReEntrega](https://docs.google.com/document/d/1UZXxjNtLTGzBXZBhdq4-8MLVN8o5dY3zVpphMTpVIf4/edit?usp=sharing)
 
 **Entrega 2 (Pila de producto + DER)**
-* [DER](https://drive.google.com/open?id=1mbUdN9dXXWqSiXzicmhXeblBxZDbcD_y)
+* [DER](https://docs.google.com/document/d/1IxzDYstTUQQ_scGRvgfwTMzUccMPGr9SbF-CDQ-CLU0/edit?usp=sharing)
 
 **Entrega 3 (Planificación + riesgos)**
 * [PGP](https://docs.google.com/document/d/1CCH-0vp3VbJlojpL6xSt2-OWr9AOI84xDpaNlUe-1Mw/edit?usp=sharing)
